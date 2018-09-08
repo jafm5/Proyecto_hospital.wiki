@@ -1,0 +1,2 @@
+# Proyecto Hospital _"Nuestra Señora del Carmen de Tabio"_
+Bienvenidos al proyecto de la app del hospital _"Nuestra Señora del Carmen de Tabio"_. Esta es la wiki donde se tendrán recursos pertinentes para el desarrollo del proyecto.
